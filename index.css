@@ -1,0 +1,117 @@
+*
+{
+    box-sizing: border-box;
+}
+body
+{
+    width: 100%;
+    margin: 0px;
+    padding: 10px;
+}
+input
+{
+    margin: 3px;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 2px solid orange;
+}
+button
+{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid white;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 5px;
+}
+.deletBtn
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 23px;
+    padding: 2px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+}
+.Enregistrer
+{
+    background-color: yellow;
+    color: black;
+    border: 2px solid black;
+}
+.boite
+{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+
+}
+.DonneesDentrees
+{
+    display: flex;
+    font-size: 20px;
+    width: 100%;
+    background-color: rgb(255, 72, 0);
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+}
+.listClient
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: yellow;
+    align-items: center;
+    margin: 5px;
+    padding: 3px;
+}
+.boiteListe
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: white;
+    width: 95%;
+    font-size: 20px;
+    padding: 5px;
+    margin: 3px;
+    border: 2px solid orange;
+}
+.eltListClient
+{
+    display: flex;
+    width: 80%;
+}
+.eltListClient>*
+{
+    margin: 3px;
+}
+
+@media (max-width: 800px) {
+
+    .DonneesDentrees
+    {
+        flex-direction: column;
+    }
+    .DonneesDentrees>*
+    {
+        width: 70%;
+    }
+    .DonneesDentrees>button
+    {
+        width: 50%;
+    }
+
+}
